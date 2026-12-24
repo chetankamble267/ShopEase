@@ -1,0 +1,4 @@
+# Optional local template. Copy to backend/application-private.properties.
+# Replace both placeholders. Supply SHOPEASE_DB_PASSWORD through the environment.
+spring.datasource.url=jdbc:mysql://localhost:3306/your_database
+spring.datasource.username=your_database_user

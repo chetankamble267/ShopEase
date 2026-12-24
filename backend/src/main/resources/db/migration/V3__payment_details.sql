@@ -1,0 +1,4 @@
+ALTER TABLE payments
+    ADD COLUMN channel VARCHAR(64),
+    ADD COLUMN payment_at TIMESTAMP NULL,
+    ADD COLUMN checkout_key VARCHAR(36) UNIQUE;
